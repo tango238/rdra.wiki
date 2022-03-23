@@ -117,9 +117,29 @@ external_system:
 $ rdra -f rdra.yml actor
 ```
 
-## 4. BUC（業務）を記述する
+## 4. 業務を記述する
 
 BUCに `used_by` を設定できるようにする： https://github.com/tango238/rdra/issues/3
+
+```
+business:
+  - name: 予約管理
+    mainly_used_by:
+      - 受付担当者
+      - 宿泊客
+
+  - name: 受付
+    mainly_used_by:
+      - 受付担当者
+      - 宿泊客
+
+  - name: 日次締め
+    mainly_used_by:
+      - 受付担当者
+      - 運営管理者
+```
+
+
 
 BUCに `used_by` が設定できたら次のコマンドでまたアクターの一覧を表示してみましょう。
 
