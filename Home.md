@@ -119,6 +119,9 @@ $ rdra -f rdra.yml actor
 
 ## 4. 業務を記述する
 
+business に mainly_used_by を設定できるようにする
+https://github.com/tango238/rdra/issues/8
+
 BUCに `used_by` を設定できるようにする： https://github.com/tango238/rdra/issues/3
 
 ```
