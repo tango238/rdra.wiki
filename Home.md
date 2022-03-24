@@ -11,7 +11,7 @@ $ npm install -g rdra
 
 Yamlファイルの記述内容は [JSON Schema](https://github.com/tango238/rdra/blob/main/src/schema.json) でチェックします。
 
-Yamlファイルを編集する前に、JSON Shema がチェックされるよう、エディタのセットアップをしておくと、入力内容をチェックしたり補完してくれたり便利になります。
+Yamlファイルを編集時に JSON Shema がチェックされるよう、エディタのセットアップをしておくことをお勧めします。
 
 
 （追記が必要）
