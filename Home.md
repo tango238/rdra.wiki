@@ -7,9 +7,12 @@ $ npm install -g rdra
 
 ## エディタのセットアップ
 
-Yamlファイルを編集する前に、エディタのセットアップをしておくと記述しやすくなります。
+このツールはYamlファイルを解析します。
 
-対応する JSON Schema を指定しておくと、入力内容をチェックしたり補完してくれます。
+Yamlファイルの記述内容は [JSON Schema](https://github.com/tango238/rdra/blob/main/src/schema.json) でチェックします。
+
+Yamlファイルを編集する前に、JSON Shema がチェックされるよう、エディタのセットアップをしておくと、入力内容をチェックしたり補完してくれたり便利になります。
+
 
 （追記が必要）
 
